@@ -11,7 +11,7 @@
   </head>
   <body>
     <!-- HTML form for inputting resume details (name, experience, skills, etc.)  -->
-    <form action="/action_page.php" target="_blank" method="get">
+    <form action="/action_page.php">
 
     <label for="username">Username:</label><br>
     <input type="text" id="username" name="username"><br>
@@ -25,10 +25,17 @@
     <label for="lname">Last name:</label><br>
     <input type="text" id="lname" name="lname"><br>
 
-    <label for="birthday">Birthday:</label>
+    <label for="skills">Skills: </label><br>
+    <input type="text" id="skills" name="skills"><br>
+
+    <label for="experience">Experience: </label><br>
+    <input type="text" id="experience" name="experience"><br>
+
+    <label for="birthday">Birthday:</label> <br>
     <input type="date" id="birthday" name="birthday"> <br>
 
-    <input type="submit" value="Submit">
+    <input type="submit" value="Submit"> 
+    <input type="submit" formaction="/action_page2.php" value="Submit as Admin">
     <input type="reset" value="Reset">
 
     </form>
